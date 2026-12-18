@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+starter/Data/
+*.pdf
+.vscode/*
+!.vscode/settings.json
+.env
