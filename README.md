@@ -20,4 +20,4 @@ py -3.12 -m venv .venv
 
 Alternatively, open the repository in VS Code and select the Python 3.12 kernel from `.venv`. Run the notebook from the top. The setup cell registers [Inter](fonts/OFL.txt) for plots without requiring a system font installation.
 
-Save the notebook before running the final HTML export cell.
+Before submitting the public GitHub link, save the notebook with its outputs and check that the tables and charts render on GitHub.
