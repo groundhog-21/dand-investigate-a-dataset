@@ -55,7 +55,7 @@ nbconvert==7.18.0
 nbformat==5.11.1
 nest-asyncio2==1.7.4
 notebook_shim==0.2.4
-numpy==1.26.4
+numpy==2.5.5
 packaging==26.4
 pandas==2.2.3
 pandocfilters==1.5.1
@@ -81,6 +81,7 @@ rfc3339-validator==0.1.4
 rfc3986-validator==0.1.1
 rfc3987-syntax==1.1.0
 rpds-py==2026.9.1
+scipy==1.18.1
 seaborn==0.13.2
 Send2Trash==2.2.0
 six==1.17.0
