@@ -6,5 +6,18 @@ starter/Data/
 .vscode/*
 !.vscode/settings.json
 .env
-/starter/Investigate_a_Dataset.html
-/Project Documentation
+*.html
+/Project Documentation/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python
+*.py[cod]
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
